@@ -1,25 +1,25 @@
 // Hero Section Slideshow
 // const heroBgImages = [
-//     "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.png",
-//     "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.png",
-//     "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.png",
-//     "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.png",
-//     "images/YAPAY ZEKA YAPILAN/2.png",
-//     "images/YAPAY ZEKA YAPILAN/4.png"
+//     "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.jpg",
+//     "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.jpg",
+//     "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.jpg",
+//     "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.jpg",
+//     "images/YAPAY ZEKA YAPILAN/2.jpg",
+//     "images/YAPAY ZEKA YAPILAN/4.jpg"
 // ];
 
 const heroBgImages = [
-    // "images/ana_ekran_döngüsü/1.png",
-    // "images/ana_ekran_döngüsü/2.png",
-    "images/ana_ekran_döngüsü/2.png",
-    "images/ana_ekran_döngüsü/1.png",
-    "images/ana_ekran_döngüsü/3.png",
-    // "images/ana_ekran_döngüsü/6.png",
+    // "images/ana_ekran_döngüsü/1.jpg",
+    // "images/ana_ekran_döngüsü/2.jpg",
+    "images/ana_ekran_döngüsü/2.jpg",
+    "images/ana_ekran_döngüsü/1.jpg",
+    "images/ana_ekran_döngüsü/3.jpg",
+    // "images/ana_ekran_döngüsü/6.jpg",
     // "images/ana_ekran_döngüsü/7.png",
-    "images/ana_ekran_döngüsü/4.png",
+    "images/ana_ekran_döngüsü/4.jpg",
     // "images/ana_ekran_döngüsü/9.png",
-    "images/ana_ekran_döngüsü/5.png",
-    "images/ana_ekran_döngüsü/6.png",
+    "images/ana_ekran_döngüsü/5.jpg",
+    "images/ana_ekran_döngüsü/6.jpg",
     // "images/ana_ekran_döngüsü/12.png"
 ];
 
@@ -251,33 +251,33 @@ const projectsData = [
         name: "Deliballı Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/7.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/6.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/8.png"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/7.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/6.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/8.jpg"
         ]
     },
     {
         name: "İstanbul Bağcılar Harun Yıldız Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/2.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/3.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.png"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/3.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.jpg"
         ]
     },
     {
         name: "İzmir Karşıyaka Nezih Kuru Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/1.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/2.png"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/2.jpg"
         ]
     },
     {
         name: "Said Bey Restoran",
         category: "gorsel-ticaret",
         images: [
-            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/1.png",
+            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/1.jpg",
             "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/2.jpg",
             "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/3.jpg",
             "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/4.jpg"
@@ -291,91 +291,91 @@ const projectsData = [
             "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/4.jpeg",
             "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/2.jpeg",
             "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/5.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/1.png"
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/1.jpg"
         ]
     },
     {
         name: "Esenler AVM",
         category: "gorsel-ticaret",
         images: [
-            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/1.png",
-            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/2.png"
+            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/2.jpg"
         ]
     },
     {
         name: "Esenler Shell Benzin İstasyonu",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/1.png",
-            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/2.png"
+            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/2.jpg"
         ]
     },
     {
         name: "Bungalov Tekirdağ 1",
         category: "gorsel-bungalov",
         images: [
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.png",
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/2.png"
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/2.jpg"
         ]
     },
     {
         name: "Bungalov Tekirdağ 2",
         category: "gorsel-bungalov",
         images: [
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/1.png",
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/2.png"
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/2.jpg"
         ]
     },
     {
         name: "İzmir Urla Er Yaman Evleri",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/6.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/2.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/3.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/5.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/4.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/6.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/3.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/5.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/4.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.jpg"
         ]
     },
     {
         name: "Karaburun Villa Tekno İnşaat",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/5.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/5.jpg",
             "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/1.jpg",
             "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/6.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/6.jpg",
             "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/4.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/8.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/7.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/4.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/8.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/7.jpg"
         ]
     },
     {
         name: "Villa 1",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/1.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/2.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/2.jpg"
         ]
     },
     {
         name: "ODTİM İnşaat Sasali Villa Paradise",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/2.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/1.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/3.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/3.jpg"
         ]
     },
     {
         name: "Yapıcıoğlu İnşaat Nazilli",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/1.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/2.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/3.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/3.jpg"
         ]
     },
     {
@@ -384,163 +384,163 @@ const projectsData = [
         images: [
             "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/3.jpg",
             "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/4.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/1.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/2.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/2.jpg"
         ]
     },
     {
         name: "Manisa Alaşehir Camii",
         category: "gorsel-diniyapilar",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/4.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/5.png"
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/4.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/5.jpg"
         ]
     },
     {
         name: "Antalya Havalimanı Petrol Ofisi",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/4.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/4.jpg"
         ]
     },
     {
         name: "Başakşehir Bayhas Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/4.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/4.jpg"
         ]
     },
     {
         name: "Esenyurt Silyon Shell Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/3.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/3.jpg"
         ]
     },
     {
         name: "Malkara Total Enerji",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/3.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/3.jpg"
         ]
     },
     {
         name: "Tuzla İSSO Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/4.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/5.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/4.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/5.jpg"
         ]
     },
     {
         name: "Tuzla Ziyade",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/4.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/4.jpg"
         ]
     },
     {
         name: "Vega",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/4.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/4.jpg"
         ]
     },
     {
         name: "Arıcı Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/3.png"
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/3.jpg"
         ]
     },
     {
         name: "Kadıköy Auto Showroom",
         category: "gorsel-otogaleri",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/3.png"
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/3.jpg"
         ]
     },
     {
         name: "Tuğçe Ecem B Blok",
         category: "gorsel-otogaleri",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/4.png"
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/4.jpg"
         ]
     },
     {
         name: "Villa 12",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/3.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/4.png"
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/4.jpg"
         ]
     },
     {
         name: "Villa 13",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/1.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/2.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/3.png"
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/3.jpg"
         ]
     },
     {
         name: "İzmir Karşıyaka Rezidans",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/1.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/2.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/3.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/4.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/5.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/3.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/4.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/5.jpg"
         ]
     },
     {
         name: "Sultangazı Kentsel Dönüşüm",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/1.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/2.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/3.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/3.jpg"
         ]
     },
     {
         name: "Emlak Konut Küçük Çekmece",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/2.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/3.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/3.jpg",
             "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/1.jpg",
             "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/4.jpg"
         ]
@@ -549,20 +549,20 @@ const projectsData = [
         name: "Emlak Konut Maraş 25 Bina",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/1.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/2.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/3.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/4.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/3.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/4.jpg"
         ]
     },
     {
         name: "Emlak Konut Ümraniye",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/2.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/3.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/4.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/3.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/4.jpg"
         ]
     },
     {
