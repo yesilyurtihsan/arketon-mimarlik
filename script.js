@@ -1,25 +1,25 @@
 // Hero Section Slideshow
 // const heroBgImages = [
-//     "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.jpg",
-//     "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.jpg",
-//     "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.jpg",
-//     "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.jpg",
-//     "images/YAPAY ZEKA YAPILAN/2.jpg",
-//     "images/YAPAY ZEKA YAPILAN/4.jpg"
+//     "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/istanbul-bagcilar-harun-yildiz-konut-3.jpg",
+//     "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/izmir-urla-er-yaman-evleri-6.jpg",
+//     "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/emlak-konut-umraniye-1.jpg",
+//     "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/bungalov-tekirdag-1-1.jpg",
+//     "images/YAPAY ZEKA YAPILAN/ana-sayfa-hero-alternatif-2.jpg",
+//     "images/YAPAY ZEKA YAPILAN/ana-sayfa-hero-alternatif-4.jpg"
 // ];
 
 const heroBgImages = [
-    // "images/ana_ekran_döngüsü/1.jpg",
-    // "images/ana_ekran_döngüsü/2.jpg",
-    "images/ana_ekran_döngüsü/2.jpg",
-    "images/ana_ekran_döngüsü/1.jpg",
-    "images/ana_ekran_döngüsü/3.jpg",
-    // "images/ana_ekran_döngüsü/6.jpg",
+    // "images/ana_ekran_döngüsü/ana-sayfa-hero-2.jpg",
+    // "images/ana_ekran_döngüsü/ana-sayfa-hero-1.jpg",
+    "images/ana_ekran_döngüsü/ana-sayfa-hero-1.jpg",
+    "images/ana_ekran_döngüsü/ana-sayfa-hero-2.jpg",
+    "images/ana_ekran_döngüsü/ana-sayfa-hero-3.jpg",
+    // "images/ana_ekran_döngüsü/ana-sayfa-hero-6.jpg",
     // "images/ana_ekran_döngüsü/7.png",
-    "images/ana_ekran_döngüsü/4.jpg",
+    "images/ana_ekran_döngüsü/ana-sayfa-hero-4.jpg",
     // "images/ana_ekran_döngüsü/9.png",
-    "images/ana_ekran_döngüsü/5.jpg",
-    "images/ana_ekran_döngüsü/6.jpg",
+    "images/ana_ekran_döngüsü/ana-sayfa-hero-5.jpg",
+    "images/ana_ekran_döngüsü/ana-sayfa-hero-6.jpg",
     // "images/ana_ekran_döngüsü/12.png"
 ];
 
@@ -251,581 +251,581 @@ const projectsData = [
         name: "Deliballı Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/7.jpg",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/6.jpg",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/8.jpg"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/deliballi-konut-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/deliballi-konut-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/deliballi-konut-3.jpg"
         ]
     },
     {
         name: "İstanbul Bağcılar Harun Yıldız Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.jpg"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/istanbul-bagcilar-harun-yildiz-konut-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/istanbul-bagcilar-harun-yildiz-konut-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/istanbul-bagcilar-harun-yildiz-konut-3.jpg"
         ]
     },
     {
         name: "İzmir Karşıyaka Nezih Kuru Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/2.jpg"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/izmir-karsiyaka-nezih-kuru-konut-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/izmir-karsiyaka-nezih-kuru-konut-2.jpg"
         ]
     },
     {
         name: "Said Bey Restoran",
         category: "gorsel-ticaret",
         images: [
-            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/4.jpg"
+            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/said-bey-restoran-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/said-bey-restoran-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/said-bey-restoran-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/16-SAİD BEY RESTORAN/said-bey-restoran-4.jpg"
         ]
     },
     {
         name: "Kuran Kursu",
         category: "gorsel-diniyapilar",
         images: [
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/3.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/4.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/2.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/5.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/1.jpg"
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/kuran-kursu-1.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/kuran-kursu-2.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/kuran-kursu-3.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/kuran-kursu-4.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/kuran-kursu-5.jpg"
         ]
     },
     {
         name: "Esenler AVM",
         category: "gorsel-ticaret",
         images: [
-            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/2.jpg"
+            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/esenler-avm-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/esenler-avm-2.jpg"
         ]
     },
     {
         name: "Esenler Shell Benzin İstasyonu",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/2.jpg"
+            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/esenler-shell-benzin-istasyonu-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/esenler-shell-benzin-istasyonu-2.jpg"
         ]
     },
     {
         name: "Bungalov Tekirdağ 1",
         category: "gorsel-bungalov",
         images: [
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/2.jpg"
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/bungalov-tekirdag-1-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/bungalov-tekirdag-1-2.jpg"
         ]
     },
     {
         name: "Bungalov Tekirdağ 2",
         category: "gorsel-bungalov",
         images: [
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/2.jpg"
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/bungalov-tekirdag-2-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/bungalov-tekirdag-2-2.jpg"
         ]
     },
     {
         name: "İzmir Urla Er Yaman Evleri",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/6.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/5.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/4.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.jpg"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/izmir-urla-er-yaman-evleri-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/izmir-urla-er-yaman-evleri-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/izmir-urla-er-yaman-evleri-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/izmir-urla-er-yaman-evleri-4.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/izmir-urla-er-yaman-evleri-5.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/izmir-urla-er-yaman-evleri-6.jpg"
         ]
     },
     {
         name: "Karaburun Villa Tekno İnşaat",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/5.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/6.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/4.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/8.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/7.jpg"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-4.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-5.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-6.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-7.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/karaburun-villa-tekno-insaat-8.jpg"
         ]
     },
     {
         name: "Villa 1",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/2.jpg"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/villa-1-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/villa-1-2.jpg"
         ]
     },
     {
         name: "ODTİM İnşaat Sasali Villa Paradise",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/3.jpg"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/odtim-insaat-sasali-villa-paradise-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/odtim-insaat-sasali-villa-paradise-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/odtim-insaat-sasali-villa-paradise-3.jpg"
         ]
     },
     {
         name: "Yapıcıoğlu İnşaat Nazilli",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/3.jpg"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/yapicioglu-insaat-nazilli-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/yapicioglu-insaat-nazilli-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/yapicioglu-insaat-nazilli-3.jpg"
         ]
     },
     {
         name: "Villa 2",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/4.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/2.jpg"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/villa-2-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/villa-2-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/villa-2-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/villa-2-4.jpg"
         ]
     },
     {
         name: "Manisa Alaşehir Camii",
         category: "gorsel-diniyapilar",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/4.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/5.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/manisa-alasehir-camii-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/manisa-alasehir-camii-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/manisa-alasehir-camii-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/manisa-alasehir-camii-4.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/manisa-alasehir-camii-5.jpg"
         ]
     },
     {
         name: "Antalya Havalimanı Petrol Ofisi",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/4.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/antalya-havalimani-petrol-ofisi-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/antalya-havalimani-petrol-ofisi-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/antalya-havalimani-petrol-ofisi-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/antalya-havalimani-petrol-ofisi-4.jpg"
         ]
     },
     {
         name: "Başakşehir Bayhas Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/4.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/basaksehir-bayhas-petrol-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/basaksehir-bayhas-petrol-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/basaksehir-bayhas-petrol-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/basaksehir-bayhas-petrol-4.jpg"
         ]
     },
     {
         name: "Esenyurt Silyon Shell Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/3.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/esenyurt-silyon-shell-petrol-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/esenyurt-silyon-shell-petrol-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/esenyurt-silyon-shell-petrol-3.jpg"
         ]
     },
     {
         name: "Malkara Total Enerji",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/3.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/malkara-total-enerji-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/malkara-total-enerji-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/malkara-total-enerji-3.jpg"
         ]
     },
     {
         name: "Tuzla İSSO Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/4.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/5.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/tuzla-isso-petrol-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/tuzla-isso-petrol-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/tuzla-isso-petrol-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/tuzla-isso-petrol-4.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/tuzla-isso-petrol-5.jpg"
         ]
     },
     {
         name: "Tuzla Ziyade",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/4.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/tuzla-ziyade-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/tuzla-ziyade-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/tuzla-ziyade-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/tuzla-ziyade-4.jpg"
         ]
     },
     {
         name: "Vega",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/4.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/vega-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/vega-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/vega-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/vega-4.jpg"
         ]
     },
     {
         name: "Arıcı Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/3.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/arici-konut-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/arici-konut-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/arici-konut-3.jpg"
         ]
     },
     {
         name: "Kadıköy Auto Showroom",
         category: "gorsel-otogaleri",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/3.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/kadikoy-auto-showroom-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/kadikoy-auto-showroom-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/kadikoy-auto-showroom-3.jpg"
         ]
     },
     {
         name: "Tuğçe Ecem B Blok",
         category: "gorsel-otogaleri",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/4.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/tugce-ecem-b-blok-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/tugce-ecem-b-blok-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/tugce-ecem-b-blok-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/tugce-ecem-b-blok-4.jpg"
         ]
     },
     {
         name: "Villa 12",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/3.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/4.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/villa-12-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/villa-12-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/villa-12-3.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/villa-12-4.jpg"
         ]
     },
     {
         name: "Villa 13",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/1.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/2.jpg",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/3.jpg"
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/villa-13-1.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/villa-13-2.jpg",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/villa-13-3.jpg"
         ]
     },
     {
         name: "İzmir Karşıyaka Rezidans",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/4.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/5.jpg"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/izmir-karsiyaka-rezidans-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/izmir-karsiyaka-rezidans-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/izmir-karsiyaka-rezidans-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/izmir-karsiyaka-rezidans-4.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/izmir-karsiyaka-rezidans-5.jpg"
         ]
     },
     {
         name: "Sultangazı Kentsel Dönüşüm",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/3.jpg"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/sultangazi-kentsel-donusum-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/sultangazi-kentsel-donusum-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/sultangazi-kentsel-donusum-3.jpg"
         ]
     },
     {
         name: "Emlak Konut Küçük Çekmece",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/4.jpg"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/emlak-konut-kucuk-cekmece-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/emlak-konut-kucuk-cekmece-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/emlak-konut-kucuk-cekmece-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/emlak-konut-kucuk-cekmece-4.jpg"
         ]
     },
     {
         name: "Emlak Konut Maraş 25 Bina",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/4.jpg"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/emlak-konut-maras-25-bina-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/emlak-konut-maras-25-bina-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/emlak-konut-maras-25-bina-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/emlak-konut-maras-25-bina-4.jpg"
         ]
     },
     {
         name: "Emlak Konut Ümraniye",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/3.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/4.jpg"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/emlak-konut-umraniye-1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/emlak-konut-umraniye-2.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/emlak-konut-umraniye-3.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/emlak-konut-umraniye-4.jpg"
         ]
     },
     {
         name: "Ümraniye Konut",
         category: "mimarlik-konut",
         images: [
-            "images/mimarlik/umraniye/1.jpg",
-            "images/mimarlik/umraniye/2.jpg",
-            "images/mimarlik/umraniye/3.jpg",
-            "images/mimarlik/umraniye/4.jpg",
-            "images/mimarlik/umraniye/5.jpg",
-            "images/mimarlik/umraniye/6.jpg",
-            "images/mimarlik/umraniye/7.jpg"
+            "images/mimarlik/umraniye/umraniye-konut-1.jpg",
+            "images/mimarlik/umraniye/umraniye-konut-2.jpg",
+            "images/mimarlik/umraniye/umraniye-konut-3.jpg",
+            "images/mimarlik/umraniye/umraniye-konut-4.jpg",
+            "images/mimarlik/umraniye/umraniye-konut-5.jpg",
+            "images/mimarlik/umraniye/umraniye-konut-6.jpg",
+            "images/mimarlik/umraniye/umraniye-konut-7.jpg"
         ]
     },
     {
         name: "1491780 EKB",
         category: "enerji",
-        images: ["images/ekb/1.jpg"]
+        images: ["images/ekb/1491780-ekb-1.jpg"]
     },
     {
         name: "Amerikan Hastanesi EKB",
         category: "enerji",
-        images: ["images/ekb/2.jpg"]
+        images: ["images/ekb/amerikan-hastanesi-ekb-1.jpg"]
     },
     {
         name: "Arketon EKB",
         category: "enerji",
-        images: ["images/ekb/3.jpg"]
+        images: ["images/ekb/arketon-ekb-1.jpg"]
     },
     {
         name: "Ersoy Bina Yatırım EKB",
         category: "enerji",
-        images: ["images/ekb/4.jpg"]
+        images: ["images/ekb/ersoy-bina-yatirim-ekb-1.jpg"]
     },
     {
         name: "Medeniyет EKB Güneş Enerjili",
         category: "enerji",
-        images: ["images/ekb/6.jpg"]
+        images: ["images/ekb/medeniy-ekb-gunes-enerjili-1.jpg"]
     },
     {
         name: "Okul EKB",
         category: "enerji",
-        images: ["images/ekb/7.jpg"]
+        images: ["images/ekb/okul-ekb-1.jpg"]
     },
     {
         name: "Onur Petrol B Blok EKB",
         category: "enerji",
-        images: ["images/ekb/8.jpg"]
+        images: ["images/ekb/onur-petrol-b-blok-ekb-1.jpg"]
     },
     {
         name: "OPET Aygaz Ankara EKB",
         category: "enerji",
-        images: ["images/ekb/9.jpg"]
+        images: ["images/ekb/opet-aygaz-ankara-ekb-1.jpg"]
     },
     {
         name: "TSK AVM EKB",
         category: "enerji",
-        images: ["images/ekb/10.jpg"]
+        images: ["images/ekb/tsk-avm-ekb-1.jpg"]
     },
     {
         name: "İDL Otel EKB",
         category: "enerji",
-        images: ["images/ekb/5.jpg"]
+        images: ["images/ekb/idl-otel-ekb-1.jpg"]
     },
     {
         name: "Bakırköy Konut",
         category: "mimarlik-konut",
         images: [
-            "images/mimarlik/bakirkoy/1.jpg",
-            "images/mimarlik/bakirkoy/2.jpg",
-            "images/mimarlik/bakirkoy/3.jpg"
+            "images/mimarlik/bakirkoy/bakirkoy-konut-1.jpg",
+            "images/mimarlik/bakirkoy/bakirkoy-konut-2.jpg",
+            "images/mimarlik/bakirkoy/bakirkoy-konut-3.jpg"
         ]
     },
     {
         name: "Akustik Proje 1",
         category: "akustik",
-        images: ["images/akustik/1.jpg"]
+        images: ["images/akustik/akustik-proje-1-1.jpg"]
     },
     {
         name: "Akustik Proje 2",
         category: "akustik",
-        images: ["images/akustik/2.jpg"]
+        images: ["images/akustik/akustik-proje-2-1.jpg"]
     },
     {
         name: "Akustik Proje 3",
         category: "akustik",
-        images: ["images/akustik/3.png"]
+        images: ["images/akustik/akustik-proje-3-1.png"]
     },
     {
         name: "Akustik Proje 4",
         category: "akustik",
-        images: ["images/akustik/4.jpg"]
+        images: ["images/akustik/akustik-proje-4-1.jpg"]
     },
     {
         name: "Akustik Proje 5",
         category: "akustik",
-        images: ["images/akustik/5.jpg"]
+        images: ["images/akustik/akustik-proje-5-1.jpg"]
     },
     {
         name: "Akustik Proje 6",
         category: "akustik",
-        images: ["images/akustik/6.jpg"]
+        images: ["images/akustik/akustik-proje-6-1.jpg"]
     },
     // İç Mimarlık - Konut Projects
     {
         name: "Bina Girişi",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/bina girişi/1.jpg",
-            "images/ic_mimari/konut/bina girişi/2.jpg"
+            "images/ic_mimari/konut/bina girişi/bina-girisi-1.jpg",
+            "images/ic_mimari/konut/bina girişi/bina-girisi-2.jpg"
         ]
     },
     {
         name: "Çamaşır Odası",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/çamaşır odası/1.jpg",
-            "images/ic_mimari/konut/çamaşır odası/2.jpg",
-            "images/ic_mimari/konut/çamaşır odası/3.jpg",
-            "images/ic_mimari/konut/çamaşır odası/4.jpg"
+            "images/ic_mimari/konut/çamaşır odası/camasir-odasi-1.jpg",
+            "images/ic_mimari/konut/çamaşır odası/camasir-odasi-2.jpg",
+            "images/ic_mimari/konut/çamaşır odası/camasir-odasi-3.jpg",
+            "images/ic_mimari/konut/çamaşır odası/camasir-odasi-4.jpg"
         ]
     },
     {
         name: "Çocuk Odası",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/çocuk odası/1.jpg",
-            "images/ic_mimari/konut/çocuk odası/2.jpg",
-            "images/ic_mimari/konut/çocuk odası/3.jpg",
-            "images/ic_mimari/konut/çocuk odası/4.jpg",
-            "images/ic_mimari/konut/çocuk odası/5.jpg",
-            "images/ic_mimari/konut/çocuk odası/6.jpg",
-            "images/ic_mimari/konut/çocuk odası/7.jpg"
+            "images/ic_mimari/konut/çocuk odası/cocuk-odasi-1.jpg",
+            "images/ic_mimari/konut/çocuk odası/cocuk-odasi-2.jpg",
+            "images/ic_mimari/konut/çocuk odası/cocuk-odasi-3.jpg",
+            "images/ic_mimari/konut/çocuk odası/cocuk-odasi-4.jpg",
+            "images/ic_mimari/konut/çocuk odası/cocuk-odasi-5.jpg",
+            "images/ic_mimari/konut/çocuk odası/cocuk-odasi-6.jpg",
+            "images/ic_mimari/konut/çocuk odası/cocuk-odasi-7.jpg"
         ]
     },
     {
         name: "Giyinme Odası",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/giyinme odası/1.jpg",
-            "images/ic_mimari/konut/giyinme odası/2.jpg",
-            "images/ic_mimari/konut/giyinme odası/3.jpg",
-            "images/ic_mimari/konut/giyinme odası/4.jpg"
+            "images/ic_mimari/konut/giyinme odası/giyinme-odasi-1.jpg",
+            "images/ic_mimari/konut/giyinme odası/giyinme-odasi-2.jpg",
+            "images/ic_mimari/konut/giyinme odası/giyinme-odasi-3.jpg",
+            "images/ic_mimari/konut/giyinme odası/giyinme-odasi-4.jpg"
         ]
     },
     {
         name: "Konut Banyo",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/konut banyo/1.jpg",
-            "images/ic_mimari/konut/konut banyo/2.jpg",
-            "images/ic_mimari/konut/konut banyo/3.jpg"
+            "images/ic_mimari/konut/konut banyo/konut-banyo-1.jpg",
+            "images/ic_mimari/konut/konut banyo/konut-banyo-2.jpg",
+            "images/ic_mimari/konut/konut banyo/konut-banyo-3.jpg"
         ]
     },
     {
         name: "Konut İçi Havuz",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/konut içi havuz/1.jpg",
-            "images/ic_mimari/konut/konut içi havuz/2.jpg",
-            "images/ic_mimari/konut/konut içi havuz/4.jpg",
-            "images/ic_mimari/konut/konut içi havuz/3.jpg",
-            "images/ic_mimari/konut/konut içi havuz/5.jpg",
-            "images/ic_mimari/konut/konut içi havuz/6.jpg",
-            "images/ic_mimari/konut/konut içi havuz/8.jpg",
-            "images/ic_mimari/konut/konut içi havuz/7.jpg",
-            "images/ic_mimari/konut/konut içi havuz/10.jpg",
-            "images/ic_mimari/konut/konut içi havuz/9.jpg",
-            "images/ic_mimari/konut/konut içi havuz/11.jpg",
-            "images/ic_mimari/konut/konut içi havuz/12.jpg",
-            "images/ic_mimari/konut/konut içi havuz/13.jpeg"
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-1.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-2.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-3.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-4.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-5.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-6.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-7.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-8.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-9.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-10.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-11.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-12.jpg",
+            "images/ic_mimari/konut/konut içi havuz/konut-ici-havuz-13.jpeg"
         ]
     },
     {
         name: "Konut WC",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/konut wc/1.jpg",
-            "images/ic_mimari/konut/konut wc/2.jpg"
+            "images/ic_mimari/konut/konut wc/konut-wc-1.jpg",
+            "images/ic_mimari/konut/konut wc/konut-wc-2.jpg"
         ]
     },
     {
         name: "Mutfak",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/mutfak/1.jpg",
-            "images/ic_mimari/konut/mutfak/2.jpg",
-            "images/ic_mimari/konut/mutfak/3.jpg",
-            "images/ic_mimari/konut/mutfak/4.jpg",
-            "images/ic_mimari/konut/mutfak/5.jpg"
+            "images/ic_mimari/konut/mutfak/mutfak-1.jpg",
+            "images/ic_mimari/konut/mutfak/mutfak-2.jpg",
+            "images/ic_mimari/konut/mutfak/mutfak-3.jpg",
+            "images/ic_mimari/konut/mutfak/mutfak-4.jpg",
+            "images/ic_mimari/konut/mutfak/mutfak-5.jpg"
         ]
     },
     {
         name: "Salon",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/salon/1.jpg",
-            "images/ic_mimari/konut/salon/2.jpg",
-            "images/ic_mimari/konut/salon/3.jpg",
-            "images/ic_mimari/konut/salon/4.jpg",
-            "images/ic_mimari/konut/salon/5.jpg"
+            "images/ic_mimari/konut/salon/salon-1.jpg",
+            "images/ic_mimari/konut/salon/salon-2.jpg",
+            "images/ic_mimari/konut/salon/salon-3.jpg",
+            "images/ic_mimari/konut/salon/salon-4.jpg",
+            "images/ic_mimari/konut/salon/salon-5.jpg"
         ]
     },
     {
         name: "Salon 2",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/salon 2/1.jpg",
-            "images/ic_mimari/konut/salon 2/2.jpg",
-            "images/ic_mimari/konut/salon 2/3.jpg",
-            "images/ic_mimari/konut/salon 2/4.jpg",
-            "images/ic_mimari/konut/salon 2/5.jpg"
+            "images/ic_mimari/konut/salon 2/salon-2-1.jpg",
+            "images/ic_mimari/konut/salon 2/salon-2-2.jpg",
+            "images/ic_mimari/konut/salon 2/salon-2-3.jpg",
+            "images/ic_mimari/konut/salon 2/salon-2-4.jpg",
+            "images/ic_mimari/konut/salon 2/salon-2-5.jpg"
         ]
     },
     {
         name: "Salon Mutfak",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/salon mutfak/1.jpg",
-            "images/ic_mimari/konut/salon mutfak/2.jpg",
-            "images/ic_mimari/konut/salon mutfak/3.jpg",
-            "images/ic_mimari/konut/salon mutfak/4.jpg"
+            "images/ic_mimari/konut/salon mutfak/salon-mutfak-1.jpg",
+            "images/ic_mimari/konut/salon mutfak/salon-mutfak-2.jpg",
+            "images/ic_mimari/konut/salon mutfak/salon-mutfak-3.jpg",
+            "images/ic_mimari/konut/salon mutfak/salon-mutfak-4.jpg"
         ]
     },
     {
         name: "Teras",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/teras/1.jpg",
-            "images/ic_mimari/konut/teras/2.jpg",
-            "images/ic_mimari/konut/teras/3.jpg",
-            "images/ic_mimari/konut/teras/4.jpg",
-            "images/ic_mimari/konut/teras/5.jpg",
-            "images/ic_mimari/konut/teras/6.jpg",
-            "images/ic_mimari/konut/teras/10.jpg",
-            "images/ic_mimari/konut/teras/7.jpg",
-            "images/ic_mimari/konut/teras/8.jpg",
-            "images/ic_mimari/konut/teras/9.jpg",
-            "images/ic_mimari/konut/teras/11.jpg"
+            "images/ic_mimari/konut/teras/teras-1.jpg",
+            "images/ic_mimari/konut/teras/teras-2.jpg",
+            "images/ic_mimari/konut/teras/teras-3.jpg",
+            "images/ic_mimari/konut/teras/teras-4.jpg",
+            "images/ic_mimari/konut/teras/teras-5.jpg",
+            "images/ic_mimari/konut/teras/teras-6.jpg",
+            "images/ic_mimari/konut/teras/teras-7.jpg",
+            "images/ic_mimari/konut/teras/teras-8.jpg",
+            "images/ic_mimari/konut/teras/teras-9.jpg",
+            "images/ic_mimari/konut/teras/teras-10.jpg",
+            "images/ic_mimari/konut/teras/teras-11.jpg"
         ]
     },
     {
         name: "Ulugöl Villa Salon Mutfak",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/1.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/2.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/3.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/4.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/5.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/6.jpg"
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/ulugol-villa-salon-mutfak-1.jpg",
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/ulugol-villa-salon-mutfak-2.jpg",
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/ulugol-villa-salon-mutfak-3.jpg",
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/ulugol-villa-salon-mutfak-4.jpg",
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/ulugol-villa-salon-mutfak-5.jpg",
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/ulugol-villa-salon-mutfak-6.jpg"
         ]
     },
     {
         name: "Yatak Odası",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/yatak odası/1.jpg",
-            "images/ic_mimari/konut/yatak odası/2.jpg",
-            "images/ic_mimari/konut/yatak odası/3.jpg",
-            "images/ic_mimari/konut/yatak odası/4.jpg",
-            "images/ic_mimari/konut/yatak odası/5.jpg"
+            "images/ic_mimari/konut/yatak odası/yatak-odasi-1.jpg",
+            "images/ic_mimari/konut/yatak odası/yatak-odasi-2.jpg",
+            "images/ic_mimari/konut/yatak odası/yatak-odasi-3.jpg",
+            "images/ic_mimari/konut/yatak odası/yatak-odasi-4.jpg",
+            "images/ic_mimari/konut/yatak odası/yatak-odasi-5.jpg"
         ]
     },
     // İç Mimarlık - Otel Projects
@@ -833,71 +833,71 @@ const projectsData = [
         name: "Butik Otel",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/butik otel/1.jpg",
-            "images/ic_mimari/otel/butik otel/2.jpg",
-            "images/ic_mimari/otel/butik otel/3.jpg",
-            "images/ic_mimari/otel/butik otel/4.jpg",
-            "images/ic_mimari/otel/butik otel/5.jpg",
-            "images/ic_mimari/otel/butik otel/6.jpg"
+            "images/ic_mimari/otel/butik otel/butik-otel-1.jpg",
+            "images/ic_mimari/otel/butik otel/butik-otel-2.jpg",
+            "images/ic_mimari/otel/butik otel/butik-otel-3.jpg",
+            "images/ic_mimari/otel/butik otel/butik-otel-4.jpg",
+            "images/ic_mimari/otel/butik otel/butik-otel-5.jpg",
+            "images/ic_mimari/otel/butik otel/butik-otel-6.jpg"
         ]
     },
     {
         name: "Ortak WC",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/ortak wc/1.jpg",
-            "images/ic_mimari/otel/ortak wc/2.jpg",
-            "images/ic_mimari/otel/ortak wc/3.jpg",
-            "images/ic_mimari/otel/ortak wc/4.jpg",
-            "images/ic_mimari/otel/ortak wc/5.jpg"
+            "images/ic_mimari/otel/ortak wc/ortak-wc-1.jpg",
+            "images/ic_mimari/otel/ortak wc/ortak-wc-2.jpg",
+            "images/ic_mimari/otel/ortak wc/ortak-wc-3.jpg",
+            "images/ic_mimari/otel/ortak wc/ortak-wc-4.jpg",
+            "images/ic_mimari/otel/ortak wc/ortak-wc-5.jpg"
         ]
     },
     {
         name: "Otel Konferans Salonu",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/otel konferans salonu/4.jpg",
-            "images/ic_mimari/otel/otel konferans salonu/1.jpg",
-            "images/ic_mimari/otel/otel konferans salonu/2.jpg",
-            "images/ic_mimari/otel/otel konferans salonu/3.jpg"
+            "images/ic_mimari/otel/otel konferans salonu/otel-konferans-salonu-1.jpg",
+            "images/ic_mimari/otel/otel konferans salonu/otel-konferans-salonu-2.jpg",
+            "images/ic_mimari/otel/otel konferans salonu/otel-konferans-salonu-3.jpg",
+            "images/ic_mimari/otel/otel konferans salonu/otel-konferans-salonu-4.jpg"
         ]
     },
     {
         name: "Otel Toplantı Salonu",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/otel toplantı salonu/4.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/5.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/1.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/2.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/3.jpg"
+            "images/ic_mimari/otel/otel toplantı salonu/otel-toplanti-salonu-1.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/otel-toplanti-salonu-2.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/otel-toplanti-salonu-3.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/otel-toplanti-salonu-4.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/otel-toplanti-salonu-5.jpg"
         ]
     },
     {
         name: "Otel Yatak Odası",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/otel yatak odası/1.jpg",
-            "images/ic_mimari/otel/otel yatak odası/2.jpg",
-            "images/ic_mimari/otel/otel yatak odası/3.jpg",
-            "images/ic_mimari/otel/otel yatak odası/4.jpg",
-            "images/ic_mimari/otel/otel yatak odası/5.jpg",
-            "images/ic_mimari/otel/otel yatak odası/6.jpg",
-            "images/ic_mimari/otel/otel yatak odası/7.jpg",
-            "images/ic_mimari/otel/otel yatak odası/8.jpg"
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-1.jpg",
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-2.jpg",
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-3.jpg",
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-4.jpg",
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-5.jpg",
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-6.jpg",
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-7.jpg",
+            "images/ic_mimari/otel/otel yatak odası/otel-yatak-odasi-8.jpg"
         ]
     },
     {
         name: "Otel Yatak Odası 2",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/otel yatak odası 2/1.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/2.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/3.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/4.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/5.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/6.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/7.jpeg"
+            "images/ic_mimari/otel/otel yatak odası 2/otel-yatak-odasi-2-1.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/otel-yatak-odasi-2-2.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/otel-yatak-odasi-2-3.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/otel-yatak-odasi-2-4.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/otel-yatak-odasi-2-5.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/otel-yatak-odasi-2-6.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/otel-yatak-odasi-2-7.jpeg"
         ]
     },
     // İç Mimarlık - Ticari Projects
@@ -905,28 +905,28 @@ const projectsData = [
         name: "Restoran",
         category: "icmimarlik-ticari",
         images: [
-            "images/ic_mimari/ticari/restoran/10.jpg",
-            "images/ic_mimari/ticari/restoran/1.jpg",
-            "images/ic_mimari/ticari/restoran/2.jpg",
-            "images/ic_mimari/ticari/restoran/3.jpg",
-            "images/ic_mimari/ticari/restoran/4.jpg",
-            "images/ic_mimari/ticari/restoran/5.jpg",
-            "images/ic_mimari/ticari/restoran/6.jpg",
-            "images/ic_mimari/ticari/restoran/7.jpg",
-            "images/ic_mimari/ticari/restoran/8.jpg",
-            "images/ic_mimari/ticari/restoran/9.jpg",
-            "images/ic_mimari/ticari/restoran/11.jpg"
+            "images/ic_mimari/ticari/restoran/restoran-1.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-2.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-3.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-4.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-5.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-6.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-7.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-8.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-9.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-10.jpg",
+            "images/ic_mimari/ticari/restoran/restoran-11.jpg"
         ]
     },
     {
         name: "Telefon Mağazası",
         category: "icmimarlik-ticari",
         images: [
-            "images/ic_mimari/ticari/telefon mağazası/1.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/2.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/3.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/4.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/5.jpg"
+            "images/ic_mimari/ticari/telefon mağazası/telefon-magazasi-1.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/telefon-magazasi-2.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/telefon-magazasi-3.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/telefon-magazasi-4.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/telefon-magazasi-5.jpg"
         ]
     },
     // İç Mimarlık - Ofis Projects
@@ -934,15 +934,15 @@ const projectsData = [
         name: "Ofis Çalışma Alanı",
         category: "icmimarlik-ofis",
         images: [
-            "images/ic_mimari/ofis/ofis çalışma alanı/9.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/1.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/3.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/4.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/5.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/6.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/7.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/8.jpg"
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-1.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-2.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-3.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-4.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-5.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-6.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-7.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-8.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/ofis-calisma-alani-9.jpg"
         ]
     }
 ];
