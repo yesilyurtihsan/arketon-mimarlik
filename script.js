@@ -1,25 +1,25 @@
 // Hero Section Slideshow
 // const heroBgImages = [
-//     "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/ChatGPT Image 27 Mar 2026 14_39_16.png",
-//     "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/ChatGPT Image 27 Mar 2026 16_10_34.png",
-//     "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/ChatGPT Image 27 Mar 2026 10_35_19.png",
-//     "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/ChatGPT Image 27 Mar 2026 14_15_22.png",
-//     "images/YAPAY ZEKA YAPILAN/ChatGPT Image 26 Mar 2026 16_07_12.png",
-//     "images/YAPAY ZEKA YAPILAN/ChatGPT Image 27 Mar 2026 10_24_16.png"
+//     "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.png",
+//     "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.png",
+//     "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.png",
+//     "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.png",
+//     "images/YAPAY ZEKA YAPILAN/2.png",
+//     "images/YAPAY ZEKA YAPILAN/4.png"
 // ];
 
 const heroBgImages = [
     // "images/ana_ekran_döngüsü/1.png",
     // "images/ana_ekran_döngüsü/2.png",
-    "images/ana_ekran_döngüsü/4.png",
+    "images/ana_ekran_döngüsü/2.png",
+    "images/ana_ekran_döngüsü/1.png",
     "images/ana_ekran_döngüsü/3.png",
-    "images/ana_ekran_döngüsü/5.png",
     // "images/ana_ekran_döngüsü/6.png",
     // "images/ana_ekran_döngüsü/7.png",
-    "images/ana_ekran_döngüsü/8.png",
+    "images/ana_ekran_döngüsü/4.png",
     // "images/ana_ekran_döngüsü/9.png",
-    "images/ana_ekran_döngüsü/10.png",
-    "images/ana_ekran_döngüsü/11.png",
+    "images/ana_ekran_döngüsü/5.png",
+    "images/ana_ekran_döngüsü/6.png",
     // "images/ana_ekran_döngüsü/12.png"
 ];
 
@@ -251,26 +251,26 @@ const projectsData = [
         name: "Deliballı Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/ChatGPT Image 24 Mar 2026 12_33_12.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/cephe_pafta.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/Mimarı planlar.png"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/7.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/6.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/1-DELİBALLI/8.png"
         ]
     },
     {
         name: "İstanbul Bağcılar Harun Yıldız Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/ChatGPT Image 27 Mar 2026 14_42_01.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/ChatGPT Image 27 Mar 2026 14_43_55.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/ChatGPT Image 27 Mar 2026 14_39_16.png"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/2.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/3.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/15-İSTANBUL BAĞCILAR HARUN YILDIZ KONUT/1.png"
         ]
     },
     {
         name: "İzmir Karşıyaka Nezih Kuru Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/ChatGPT Image 27 Mar 2026 15_42_56.png",
-            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/ChatGPT Image 27 Mar 2026 15_49_39.png"
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/1.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/21-İZMİR KARŞIYAKA NEZİH KURU KONUT/2.png"
         ]
     },
     {
@@ -287,354 +287,354 @@ const projectsData = [
         name: "Kuran Kursu",
         category: "gorsel-diniyapilar",
         images: [
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/WhatsApp Image 2026-02-19 at 20.01.36.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/WhatsApp Image 2026-02-19 at 20.11.38.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/WhatsApp Image 2026-02-19 at 19.46.24.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/WhatsApp Image 2026-02-19 at 20.19.18.jpeg",
-            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/bina_16k_upscaled.png"
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/3.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/4.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/2.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/5.jpeg",
+            "images/YAPAY ZEKA YAPILAN/2-KURAN KURSU/1.png"
         ]
     },
     {
         name: "Esenler AVM",
         category: "gorsel-ticaret",
         images: [
-            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/ChatGPT Image 26 Mar 2026 13_17_12.png",
-            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/ChatGPT Image 26 Mar 2026 13_23_37.png"
+            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/1.png",
+            "images/YAPAY ZEKA YAPILAN/2-TİCARET/4-ESENLER AVM/2.png"
         ]
     },
     {
         name: "Esenler Shell Benzin İstasyonu",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/ChatGPT Image 26 Mar 2026 12_11_12.png",
-            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/ChatGPT Image 26 Mar 2026 12_24_51.png"
+            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/1.png",
+            "images/YAPAY ZEKA YAPILAN/3-AKARYAKIT İSTASYONU/3-ESENLER SHELL BENZİN İSTASYONU/2.png"
         ]
     },
     {
         name: "Bungalov Tekirdağ 1",
         category: "gorsel-bungalov",
         images: [
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/ChatGPT Image 27 Mar 2026 14_15_22.png",
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/ChatGPT Image 27 Mar 2026 14_19_39.png"
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/1.png",
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/18-BUNGALOW TEKİRDAĞ/2.png"
         ]
     },
     {
         name: "Bungalov Tekirdağ 2",
         category: "gorsel-bungalov",
         images: [
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/ChatGPT Image 27 Mar 2026 13_19_40.png",
-            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/ChatGPT Image 27 Mar 2026 13_22_21.png"
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/1.png",
+            "images/YAPAY ZEKA YAPILAN/6-BUNGALOW/19-BUNGALOW TEKİRDAĞ 2/2.png"
         ]
     },
     {
         name: "İzmir Urla Er Yaman Evleri",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/ChatGPT Image 27 Mar 2026 16_47_52.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/ChatGPT Image 27 Mar 2026 16_13_45.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/ChatGPT Image 27 Mar 2026 16_29_45.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/ChatGPT Image 27 Mar 2026 16_41_26.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/ChatGPT Image 27 Mar 2026 16_39_35.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/ChatGPT Image 27 Mar 2026 16_10_34.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/6.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/2.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/3.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/5.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/4.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/1-İZMİR URLA ER YAMAN EVLERİ/1.png"
         ]
     },
     {
         name: "Karaburun Villa Tekno İnşaat",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/ChatGPT Image 27 Mar 2026 12_32_11.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/5.png",
             "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/1.jpg",
             "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/2.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/ChatGPT Image 30 Mar 2026 22_21_56.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/4.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/ChatGPT Image 27 Mar 2026 12_29_41.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/ChatGPT Image 30 Mar 2026 22_29_50.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/ChatGPT Image 30 Mar 2026 22_27_09.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/6.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/3.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/4.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/8.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/2-KARABURUN VİLLA TEKNO İNŞAAT/7.png"
         ]
     },
     {
         name: "Villa 1",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/ChatGPT Image 26 Mar 2026 16_25_30.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/ChatGPT Image 26 Mar 2026 16_32_21.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/1.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/8-VİLLA 1/2.png"
         ]
     },
     {
         name: "ODTİM İnşaat Sasali Villa Paradise",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/ChatGPT Image 27 Mar 2026 13_00_26.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/ChatGPT Image 27 Mar 2026 12_36_49.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/ChatGPT Image 27 Mar 2026 14_51_20.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/2.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/1.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/12-ODTİM İNŞAAT SASALI VİLLA PARADİSE/3.png"
         ]
     },
     {
         name: "Yapıcıoğlu İnşaat Nazilli",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/ChatGPT Image 27 Mar 2026 13_08_38.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/ChatGPT Image 27 Mar 2026 13_10_14.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/ChatGPT Image 27 Mar 2026 13_11_47.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/1.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/2.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/13-YAPICIOĞLU İNŞAAT NAZİLLİ/3.png"
         ]
     },
     {
         name: "Villa 2",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/Y2.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/Y3.jpg",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/ChatGPT Image 27 Mar 2026 10_06_11.png",
-            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/ChatGPT Image 27 Mar 2026 10_07_39.png"
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/3.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/4.jpg",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/1.png",
+            "images/YAPAY ZEKA YAPILAN/4-VİLLA/9-VİLLA 2/2.png"
         ]
     },
     {
         name: "Manisa Alaşehir Camii",
         category: "gorsel-diniyapilar",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/ChatGPT Image 31 Mar 2026 21_38_15.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/ChatGPT Image 31 Mar 2026 21_41_15.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/ChatGPT Image 31 Mar 2026 21_43_30.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/ChatGPT Image 31 Mar 2026 21_45_07.png",
-            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/ChatGPT Image 31 Mar 2026 22_00_36.png"
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/4.png",
+            "images/YAPAY ZEKA YAPILAN 2/CAMİ/MANİSA ALAŞEHİR CAMİİ/5.png"
         ]
     },
     {
         name: "Antalya Havalimanı Petrol Ofisi",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/ChatGPT Image 31 Mar 2026 21_22_45.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/ChatGPT Image 31 Mar 2026 21_24_08.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/ChatGPT Image 31 Mar 2026 21_27_57.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/ChatGPT Image 31 Mar 2026 21_31_43.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ANTALYA HAVALİMANI PETROL OFİSİ/4.png"
         ]
     },
     {
         name: "Başakşehir Bayhas Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/ChatGPT Image 31 Mar 2026 19_08_36.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/ChatGPT Image 31 Mar 2026 19_10_10.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/ChatGPT Image 31 Mar 2026 19_11_27.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/ChatGPT Image 31 Mar 2026 19_15_45.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/BAŞAKŞEHİR BAYHAS PETROL/4.png"
         ]
     },
     {
         name: "Esenyurt Silyon Shell Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/ChatGPT Image 31 Mar 2026 19_22_45.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/ChatGPT Image 31 Mar 2026 19_28_01.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/ChatGPT Image 31 Mar 2026 19_28_58.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/ESENYURT SİLYON SHELL PETROL/3.png"
         ]
     },
     {
         name: "Malkara Total Enerji",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/ChatGPT Image 31 Mar 2026 16_27_14.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/ChatGPT Image 31 Mar 2026 16_31_57.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/ChatGPT Image 31 Mar 2026 16_37_09.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/MALKARA TOTAL ENERJİ/3.png"
         ]
     },
     {
         name: "Tuzla İSSO Petrol",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/ChatGPT Image 31 Mar 2026 16_59_04.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/ChatGPT Image 31 Mar 2026 17_07_23.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/ChatGPT Image 31 Mar 2026 17_11_28.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/ChatGPT Image 31 Mar 2026 17_16_44.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/ChatGPT Image 31 Mar 2026 17_23_34.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/4.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA İSSO PETROL/5.png"
         ]
     },
     {
         name: "Tuzla Ziyade",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/ChatGPT Image 31 Mar 2026 19_55_50.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/ChatGPT Image 31 Mar 2026 20_01_01.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/ChatGPT Image 31 Mar 2026 20_05_10.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/ChatGPT Image 31 Mar 2026 20_07_42.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/TUZLA ZİYADE/4.png"
         ]
     },
     {
         name: "Vega",
         category: "gorsel-akaryakit",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/ChatGPT Image 31 Mar 2026 22_13_05.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/ChatGPT Image 31 Mar 2026 22_22_31.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/ChatGPT Image 31 Mar 2026 22_24_00.png",
-            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/ChatGPT Image 31 Mar 2026 22_25_53.png"
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/İSTASYON/VEGA/4.png"
         ]
     },
     {
         name: "Arıcı Konut",
         category: "gorsel-konut",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/ChatGPT Image 31 Mar 2026 23_04_12.png",
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/ChatGPT Image 31 Mar 2026 23_04_25.png",
-            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/ChatGPT Image 31 Mar 2026 23_13_09.png"
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/KONUT/ARICI/3.png"
         ]
     },
     {
         name: "Kadıköy Auto Showroom",
         category: "gorsel-otogaleri",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/ChatGPT Image 31 Mar 2026 16_06_59.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/ChatGPT Image 31 Mar 2026 16_10_51.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/ChatGPT Image 31 Mar 2026 16_15_55.png"
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/KADIKÖY AUTO SHOWROOM/3.png"
         ]
     },
     {
         name: "Tuğçe Ecem B Blok",
         category: "gorsel-otogaleri",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/ChatGPT Image 31 Mar 2026 22_47_21.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/ChatGPT Image 31 Mar 2026 22_50_02.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/ChatGPT Image 31 Mar 2026 22_52_05.png",
-            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/ChatGPT Image 31 Mar 2026 22_55_35.png"
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/OTO GALERİ/TUĞÇE ECEM B BLOK/4.png"
         ]
     },
     {
         name: "Villa 12",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/ChatGPT Image 31 Mar 2026 20_38_05.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/ChatGPT Image 31 Mar 2026 20_40_59.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/ChatGPT Image 31 Mar 2026 20_42_39.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/ChatGPT Image 31 Mar 2026 20_46_01.png"
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/3.png",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 12/4.png"
         ]
     },
     {
         name: "Villa 13",
         category: "gorsel-villa",
         images: [
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/ChatGPT Image 31 Mar 2026 20_22_25.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/ChatGPT Image 31 Mar 2026 20_29_03.png",
-            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/ChatGPT Image 31 Mar 2026 20_30_15.png"
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/1.png",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/2.png",
+            "images/YAPAY ZEKA YAPILAN 2/VİLLA/VİLLA 13/3.png"
         ]
     },
     {
         name: "İzmir Karşıyaka Rezidans",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/ChatGPT Image 27 Mar 2026 15_07_01.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/ChatGPT Image 27 Mar 2026 15_07_03.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/ChatGPT Image 27 Mar 2026 15_11_28.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/ChatGPT Image 27 Mar 2026 15_17_54.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/ChatGPT Image 27 Mar 2026 15_31_06.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/1.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/2.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/3.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/4.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/22-İZMİR KARŞIYAKA REZİDANS/5.png"
         ]
     },
     {
         name: "Sultangazı Kentsel Dönüşüm",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/ChatGPT Image 30 Mar 2026 21_10_30.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/ChatGPT Image 30 Mar 2026 21_18_40.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/ChatGPT Image 30 Mar 2026 22_14_33.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/1.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/2.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/23-SULTANGAZİ KENTSEL DÖNÜŞÜM/3.png"
         ]
     },
     {
         name: "Emlak Konut Küçük Çekmece",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/ChatGPT Image 26 Mar 2026 13_48_35.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/ChatGPT Image 26 Mar 2026 13_59_58.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/4.jpg",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/y1_14 - Photo.jpg"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/2.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/3.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/1.jpg",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/5-EMLAK KONUT KÜÇÜK ÇEKMECE/4.jpg"
         ]
     },
     {
         name: "Emlak Konut Maraş 25 Bina",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/ChatGPT Image 26 Mar 2026 14_35_30.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/ChatGPT Image 26 Mar 2026 14_40_36.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/ChatGPT Image 26 Mar 2026 14_53_51.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/ChatGPT Image 26 Mar 2026 15_18_48.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/1.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/2.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/3.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/6-EMLAK KONUT MARAŞ 25 BİNA/4.png"
         ]
     },
     {
         name: "Emlak Konut Ümraniye",
         category: "gorsel-site",
         images: [
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/ChatGPT Image 27 Mar 2026 10_35_19.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/ChatGPT Image 27 Mar 2026 10_36_48.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/ChatGPT Image 27 Mar 2026 11_11_05.png",
-            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/ChatGPT Image 27 Mar 2026 11_14_53.png"
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/1.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/2.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/3.png",
+            "images/YAPAY ZEKA YAPILAN/5-SİTE/7-EMLAK KONUT ÜMRANİYE/4.png"
         ]
     },
     {
         name: "Ümraniye Konut",
         category: "mimarlik-konut",
         images: [
-            "images/mimarlik/umraniye/1+1 TİP A.jpg",
-            "images/mimarlik/umraniye/1+1 TİP B.jpg",
-            "images/mimarlik/umraniye/2+1 KÖŞE.jpg",
-            "images/mimarlik/umraniye/3+1 KÖŞE.jpg",
-            "images/mimarlik/umraniye/A BLOK NK.jpg",
-            "images/mimarlik/umraniye/B BLOK NK.jpg",
-            "images/mimarlik/umraniye/C BLOK NK.jpg"
+            "images/mimarlik/umraniye/1.jpg",
+            "images/mimarlik/umraniye/2.jpg",
+            "images/mimarlik/umraniye/3.jpg",
+            "images/mimarlik/umraniye/4.jpg",
+            "images/mimarlik/umraniye/5.jpg",
+            "images/mimarlik/umraniye/6.jpg",
+            "images/mimarlik/umraniye/7.jpg"
         ]
     },
     {
         name: "1491780 EKB",
         category: "enerji",
-        images: ["images/ekb/1491780-0001.jpg"]
+        images: ["images/ekb/1.jpg"]
     },
     {
         name: "Amerikan Hastanesi EKB",
         category: "enerji",
-        images: ["images/ekb/AMERİKAN HASTANESİ EKB-0001.jpg"]
+        images: ["images/ekb/2.jpg"]
     },
     {
         name: "Arketon EKB",
         category: "enerji",
-        images: ["images/ekb/Arketon Ekb2.jpg"]
+        images: ["images/ekb/3.jpg"]
     },
     {
         name: "Ersoy Bina Yatırım EKB",
         category: "enerji",
-        images: ["images/ekb/ERSOY BİNA YAT. EKB ÖN SONUÇ-0001.jpg"]
+        images: ["images/ekb/4.jpg"]
     },
     {
         name: "Medeniyет EKB Güneş Enerjili",
         category: "enerji",
-        images: ["images/ekb/MEDENİYET EKB GÜNEŞ ENERJİLİ.jpg"]
+        images: ["images/ekb/6.jpg"]
     },
     {
         name: "Okul EKB",
         category: "enerji",
-        images: ["images/ekb/OKUL EKB İMZASIZ-0001.jpg"]
+        images: ["images/ekb/7.jpg"]
     },
     {
         name: "Onur Petrol B Blok EKB",
         category: "enerji",
-        images: ["images/ekb/ONUR PETROL b blok-0001.jpg"]
+        images: ["images/ekb/8.jpg"]
     },
     {
         name: "OPET Aygaz Ankara EKB",
         category: "enerji",
-        images: ["images/ekb/OPET AYGAZ ANKARA EKB-0001.jpg"]
+        images: ["images/ekb/9.jpg"]
     },
     {
         name: "TSK AVM EKB",
         category: "enerji",
-        images: ["images/ekb/tsk avm ekb-0001.jpg"]
+        images: ["images/ekb/10.jpg"]
     },
     {
         name: "İDL Otel EKB",
         category: "enerji",
-        images: ["images/ekb/İDL OTEL EKB-0001.jpg"]
+        images: ["images/ekb/5.jpg"]
     },
     {
         name: "Bakırköy Konut",
         category: "mimarlik-konut",
         images: [
-            "images/mimarlik/bakirkoy/1.bodrum kat.jpg",
-            "images/mimarlik/bakirkoy/normal kat.jpg",
-            "images/mimarlik/bakirkoy/zemin kat.jpg"
+            "images/mimarlik/bakirkoy/1.jpg",
+            "images/mimarlik/bakirkoy/2.jpg",
+            "images/mimarlik/bakirkoy/3.jpg"
         ]
     },
     {
@@ -660,30 +660,30 @@ const projectsData = [
     {
         name: "Akustik Proje 5",
         category: "akustik",
-        images: ["images/akustik/6.jpg"]
+        images: ["images/akustik/5.jpg"]
     },
     {
         name: "Akustik Proje 6",
         category: "akustik",
-        images: ["images/akustik/7.jpg"]
+        images: ["images/akustik/6.jpg"]
     },
     // İç Mimarlık - Konut Projects
     {
         name: "Bina Girişi",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/bina girişi/c.jpg",
-            "images/ic_mimari/konut/bina girişi/E.jpg"
+            "images/ic_mimari/konut/bina girişi/1.jpg",
+            "images/ic_mimari/konut/bina girişi/2.jpg"
         ]
     },
     {
         name: "Çamaşır Odası",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/çamaşır odası/1_Post.jpg",
-            "images/ic_mimari/konut/çamaşır odası/2_Post.jpg",
-            "images/ic_mimari/konut/çamaşır odası/3_Post.jpg",
-            "images/ic_mimari/konut/çamaşır odası/4_Post.jpg"
+            "images/ic_mimari/konut/çamaşır odası/1.jpg",
+            "images/ic_mimari/konut/çamaşır odası/2.jpg",
+            "images/ic_mimari/konut/çamaşır odası/3.jpg",
+            "images/ic_mimari/konut/çamaşır odası/4.jpg"
         ]
     },
     {
@@ -703,57 +703,57 @@ const projectsData = [
         name: "Giyinme Odası",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/giyinme odası/1-2.jpg",
-            "images/ic_mimari/konut/giyinme odası/2-2.jpg",
-            "images/ic_mimari/konut/giyinme odası/2-3-2.jpg",
-            "images/ic_mimari/konut/giyinme odası/3-2.jpg"
+            "images/ic_mimari/konut/giyinme odası/1.jpg",
+            "images/ic_mimari/konut/giyinme odası/2.jpg",
+            "images/ic_mimari/konut/giyinme odası/3.jpg",
+            "images/ic_mimari/konut/giyinme odası/4.jpg"
         ]
     },
     {
         name: "Konut Banyo",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/konut banyo/banyo1_Post.jpg",
-            "images/ic_mimari/konut/konut banyo/banyo2_Post.jpg",
-            "images/ic_mimari/konut/konut banyo/banyo3_Post.jpg"
+            "images/ic_mimari/konut/konut banyo/1.jpg",
+            "images/ic_mimari/konut/konut banyo/2.jpg",
+            "images/ic_mimari/konut/konut banyo/3.jpg"
         ]
     },
     {
         name: "Konut İçi Havuz",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/konut içi havuz/1_View01_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/2_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/3_Post111.jpg",
-            "images/ic_mimari/konut/konut içi havuz/3_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/4_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/5_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/6_Post111.jpg",
-            "images/ic_mimari/konut/konut içi havuz/6_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/7_Post111.jpg",
-            "images/ic_mimari/konut/konut içi havuz/7_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/8_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/9_Post.jpg",
-            "images/ic_mimari/konut/konut içi havuz/WhatsApp Image 2023-09-12 at 15.51.19.jpeg"
+            "images/ic_mimari/konut/konut içi havuz/1.jpg",
+            "images/ic_mimari/konut/konut içi havuz/2.jpg",
+            "images/ic_mimari/konut/konut içi havuz/4.jpg",
+            "images/ic_mimari/konut/konut içi havuz/3.jpg",
+            "images/ic_mimari/konut/konut içi havuz/5.jpg",
+            "images/ic_mimari/konut/konut içi havuz/6.jpg",
+            "images/ic_mimari/konut/konut içi havuz/8.jpg",
+            "images/ic_mimari/konut/konut içi havuz/7.jpg",
+            "images/ic_mimari/konut/konut içi havuz/10.jpg",
+            "images/ic_mimari/konut/konut içi havuz/9.jpg",
+            "images/ic_mimari/konut/konut içi havuz/11.jpg",
+            "images/ic_mimari/konut/konut içi havuz/12.jpg",
+            "images/ic_mimari/konut/konut içi havuz/13.jpeg"
         ]
     },
     {
         name: "Konut WC",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/konut wc/wc1_Post.jpg",
-            "images/ic_mimari/konut/konut wc/wc2_Post.jpg"
+            "images/ic_mimari/konut/konut wc/1.jpg",
+            "images/ic_mimari/konut/konut wc/2.jpg"
         ]
     },
     {
         name: "Mutfak",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/mutfak/murfak3-1_Post.jpg",
-            "images/ic_mimari/konut/mutfak/r1.jpg",
-            "images/ic_mimari/konut/mutfak/r2_Post.jpg",
-            "images/ic_mimari/konut/mutfak/r3_Post.jpg",
-            "images/ic_mimari/konut/mutfak/rev1_Post-2.jpg"
+            "images/ic_mimari/konut/mutfak/1.jpg",
+            "images/ic_mimari/konut/mutfak/2.jpg",
+            "images/ic_mimari/konut/mutfak/3.jpg",
+            "images/ic_mimari/konut/mutfak/4.jpg",
+            "images/ic_mimari/konut/mutfak/5.jpg"
         ]
     },
     {
@@ -771,11 +771,11 @@ const projectsData = [
         name: "Salon 2",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/salon 2/1_Post.jpg",
-            "images/ic_mimari/konut/salon 2/2_Post.jpg",
-            "images/ic_mimari/konut/salon 2/3_Post.jpg",
-            "images/ic_mimari/konut/salon 2/4_Post.jpg",
-            "images/ic_mimari/konut/salon 2/5_Post.jpg"
+            "images/ic_mimari/konut/salon 2/1.jpg",
+            "images/ic_mimari/konut/salon 2/2.jpg",
+            "images/ic_mimari/konut/salon 2/3.jpg",
+            "images/ic_mimari/konut/salon 2/4.jpg",
+            "images/ic_mimari/konut/salon 2/5.jpg"
         ]
     },
     {
@@ -783,26 +783,26 @@ const projectsData = [
         category: "icmimarlik-konut",
         images: [
             "images/ic_mimari/konut/salon mutfak/1.jpg",
+            "images/ic_mimari/konut/salon mutfak/2.jpg",
             "images/ic_mimari/konut/salon mutfak/3.jpg",
-            "images/ic_mimari/konut/salon mutfak/8.jpg",
-            "images/ic_mimari/konut/salon mutfak/Salon1.jpg"
+            "images/ic_mimari/konut/salon mutfak/4.jpg"
         ]
     },
     {
         name: "Teras",
         category: "icmimarlik-konut",
         images: [
-            "images/ic_mimari/konut/teras/SAĞ TERAS 1.jpg",
-            "images/ic_mimari/konut/teras/SAĞ TERAS 2.jpg",
-            "images/ic_mimari/konut/teras/SAĞ TERAS 3.jpg",
-            "images/ic_mimari/konut/teras/SAĞ TERAS 4.jpg",
-            "images/ic_mimari/konut/teras/SAĞ TERAS 5.jpg",
-            "images/ic_mimari/konut/teras/SAĞ TERAS 6.jpg",
-            "images/ic_mimari/konut/teras/SOL TERAS 10.jpg",
-            "images/ic_mimari/konut/teras/SOL TERAS 7.jpg",
-            "images/ic_mimari/konut/teras/SOL TERAS 8.jpg",
-            "images/ic_mimari/konut/teras/SOL TERAS 9.jpg",
-            "images/ic_mimari/konut/teras/ŞÖM.jpg"
+            "images/ic_mimari/konut/teras/1.jpg",
+            "images/ic_mimari/konut/teras/2.jpg",
+            "images/ic_mimari/konut/teras/3.jpg",
+            "images/ic_mimari/konut/teras/4.jpg",
+            "images/ic_mimari/konut/teras/5.jpg",
+            "images/ic_mimari/konut/teras/6.jpg",
+            "images/ic_mimari/konut/teras/10.jpg",
+            "images/ic_mimari/konut/teras/7.jpg",
+            "images/ic_mimari/konut/teras/8.jpg",
+            "images/ic_mimari/konut/teras/9.jpg",
+            "images/ic_mimari/konut/teras/11.jpg"
         ]
     },
     {
@@ -811,10 +811,10 @@ const projectsData = [
         images: [
             "images/ic_mimari/konut/ulugöl villa salon mutfak/1.jpg",
             "images/ic_mimari/konut/ulugöl villa salon mutfak/2.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/4a.jpg",
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/3.jpg",
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/4.jpg",
             "images/ic_mimari/konut/ulugöl villa salon mutfak/5.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/6.jpg",
-            "images/ic_mimari/konut/ulugöl villa salon mutfak/7.jpg"
+            "images/ic_mimari/konut/ulugöl villa salon mutfak/6.jpg"
         ]
     },
     {
@@ -845,32 +845,32 @@ const projectsData = [
         name: "Ortak WC",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/ortak wc/1_Post-2.jpg",
-            "images/ic_mimari/otel/ortak wc/2_Post-2.jpg",
-            "images/ic_mimari/otel/ortak wc/3_Post-2.jpg",
-            "images/ic_mimari/otel/ortak wc/4_Post-2.jpg",
-            "images/ic_mimari/otel/ortak wc/top_Post-2.jpg"
+            "images/ic_mimari/otel/ortak wc/1.jpg",
+            "images/ic_mimari/otel/ortak wc/2.jpg",
+            "images/ic_mimari/otel/ortak wc/3.jpg",
+            "images/ic_mimari/otel/ortak wc/4.jpg",
+            "images/ic_mimari/otel/ortak wc/5.jpg"
         ]
     },
     {
         name: "Otel Konferans Salonu",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/otel konferans salonu/10_Post.jpg",
-            "images/ic_mimari/otel/otel konferans salonu/1_View01_Post.jpg",
-            "images/ic_mimari/otel/otel konferans salonu/6_Post.jpg",
-            "images/ic_mimari/otel/otel konferans salonu/8_Post.jpg"
+            "images/ic_mimari/otel/otel konferans salonu/4.jpg",
+            "images/ic_mimari/otel/otel konferans salonu/1.jpg",
+            "images/ic_mimari/otel/otel konferans salonu/2.jpg",
+            "images/ic_mimari/otel/otel konferans salonu/3.jpg"
         ]
     },
     {
         name: "Otel Toplantı Salonu",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/otel toplantı salonu/10_Post-2.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/11_Post-2.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/1_Post-2.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/3_Post-2.jpg",
-            "images/ic_mimari/otel/otel toplantı salonu/9_Post-2.jpg"
+            "images/ic_mimari/otel/otel toplantı salonu/4.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/5.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/1.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/2.jpg",
+            "images/ic_mimari/otel/otel toplantı salonu/3.jpg"
         ]
     },
     {
@@ -891,13 +891,13 @@ const projectsData = [
         name: "Otel Yatak Odası 2",
         category: "icmimarlik-otel",
         images: [
-            "images/ic_mimari/otel/otel yatak odası 2/WhatsApp Image 2022-07-02 at 15.58.14.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/WhatsApp Image 2022-07-02 at 15.58.15 (1).jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/WhatsApp Image 2022-07-02 at 15.58.15 (2).jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/WhatsApp Image 2022-07-02 at 15.58.15.jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/WhatsApp Image 2022-07-02 at 15.58.16 (1).jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/WhatsApp Image 2022-07-02 at 15.58.16 (2).jpeg",
-            "images/ic_mimari/otel/otel yatak odası 2/WhatsApp Image 2022-07-02 at 15.58.16.jpeg"
+            "images/ic_mimari/otel/otel yatak odası 2/1.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/2.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/3.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/4.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/5.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/6.jpeg",
+            "images/ic_mimari/otel/otel yatak odası 2/7.jpeg"
         ]
     },
     // İç Mimarlık - Ticari Projects
@@ -905,28 +905,28 @@ const projectsData = [
         name: "Restoran",
         category: "icmimarlik-ticari",
         images: [
-            "images/ic_mimari/ticari/restoran/10_Post.jpg",
-            "images/ic_mimari/ticari/restoran/1_Post.jpg",
-            "images/ic_mimari/ticari/restoran/2_Post.jpg",
-            "images/ic_mimari/ticari/restoran/3_Post.jpg",
-            "images/ic_mimari/ticari/restoran/4_Post.jpg",
-            "images/ic_mimari/ticari/restoran/5_Post.jpg",
-            "images/ic_mimari/ticari/restoran/6_Post.jpg",
-            "images/ic_mimari/ticari/restoran/7_Post.jpg",
-            "images/ic_mimari/ticari/restoran/8_Post.jpg",
-            "images/ic_mimari/ticari/restoran/9_Post.jpg",
-            "images/ic_mimari/ticari/restoran/top_Post.jpg"
+            "images/ic_mimari/ticari/restoran/10.jpg",
+            "images/ic_mimari/ticari/restoran/1.jpg",
+            "images/ic_mimari/ticari/restoran/2.jpg",
+            "images/ic_mimari/ticari/restoran/3.jpg",
+            "images/ic_mimari/ticari/restoran/4.jpg",
+            "images/ic_mimari/ticari/restoran/5.jpg",
+            "images/ic_mimari/ticari/restoran/6.jpg",
+            "images/ic_mimari/ticari/restoran/7.jpg",
+            "images/ic_mimari/ticari/restoran/8.jpg",
+            "images/ic_mimari/ticari/restoran/9.jpg",
+            "images/ic_mimari/ticari/restoran/11.jpg"
         ]
     },
     {
         name: "Telefon Mağazası",
         category: "icmimarlik-ticari",
         images: [
-            "images/ic_mimari/ticari/telefon mağazası/1_Post.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/2_Post.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/3_Post.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/4_Post.jpg",
-            "images/ic_mimari/ticari/telefon mağazası/5_Post.jpg"
+            "images/ic_mimari/ticari/telefon mağazası/1.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/2.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/3.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/4.jpg",
+            "images/ic_mimari/ticari/telefon mağazası/5.jpg"
         ]
     },
     // İç Mimarlık - Ofis Projects
@@ -934,15 +934,15 @@ const projectsData = [
         name: "Ofis Çalışma Alanı",
         category: "icmimarlik-ofis",
         images: [
-            "images/ic_mimari/ofis/ofis çalışma alanı/10_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/1_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/2_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/3_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/4_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/6_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/7_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/8_Post-2.jpg",
-            "images/ic_mimari/ofis/ofis çalışma alanı/9_Post-2.jpg"
+            "images/ic_mimari/ofis/ofis çalışma alanı/9.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/1.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/2.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/3.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/4.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/5.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/6.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/7.jpg",
+            "images/ic_mimari/ofis/ofis çalışma alanı/8.jpg"
         ]
     }
 ];
