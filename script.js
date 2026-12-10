@@ -274,6 +274,28 @@ const projectsData = [
         ]
     },
     {
+        name: "Köksal Konut 1",
+        category: "gorsel-konut",
+        images: [
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 1/koksal-konut-1-1.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 1/koksal-konut-1-2.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 1/koksal-konut-1-3.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 1/koksal-konut-1-4.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 1/koksal-konut-1-5.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 1/koksal-konut-1-6.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 1/koksal-konut-1-7.png"
+        ]
+    },
+    {
+        name: "Köksal Konut 2",
+        category: "gorsel-konut",
+        images: [
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 2/koksal-konut-2-1.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 2/koksal-konut-2-2.png",
+            "images/YAPAY ZEKA YAPILAN/1-KONUT/Köksal Konut 2/koksal-konut-2-3.png"
+        ]
+    },
+    {
         name: "Said Bey Restoran",
         category: "gorsel-ticaret",
         images: [
